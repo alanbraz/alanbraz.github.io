@@ -285,7 +285,7 @@ const DATA = {
         },
         {
           title: "IA Sob Controle #229",
-          desc: "Comentando a queda das ações da IBM depois no anúncio da Anthropic sobre como o Cloude Code pode modernizar aplicações em COBOL.",
+          desc: "Comentando a queda das ações da IBM depois do anúncio da Anthropic sobre como o Claude Code pode modernizar aplicações em COBOL.",
           type: "Podcast",
           link: "https://open.spotify.com/episode/6ImA44eWtjNb8JF22U1nks?si=XX4aYZEPSkGi43onNMEYmw&t=1659",
           icon: <Mic size={20} className="text-pink-500" />

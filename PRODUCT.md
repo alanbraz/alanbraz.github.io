@@ -28,7 +28,7 @@ Alan has built and evaluated multi-agent systems since 2017, before "agentic AI"
 ## Operating Context
 
 - **Brazil first.** Portuguese is the primary market and language, and most bookings come from Brazil. English exists for international credibility and the occasional global event.
-- Language is set by `?lang=en|pt` (shareable links) or falls back to browser locale; `<html lang>` follows it.
+- Language is set by `?lang=en|pt` (shareable links). Without it, a browser with any Portuguese locale, or a device in a Brazilian time zone, gets PT, and everyone else gets EN. No IP geolocation is used. `index.html` ships PT metadata (`lang="pt-BR"`, `og:locale` pt_BR), so link previews on WhatsApp and LinkedIn are in Portuguese. hreflang alternates point to `?lang=pt` and `?lang=en`, and the app syncs `<html lang>`, title, description and canonical to the chosen language.
 - **Portuguese-language content stays in the PT version.** The PullreCast podcast and most talks and appearances are in Portuguese, so the media list, teaching (Alura, Maratona IA), the podcast card, the live episode feed, and the Spotify and Instagram (@pullrecast) links show only in PT. This is deliberate, not a gap to close.
 - English shows English-language proof only. Today that is one videocast: *Technology and Friends* episode 915, "How Gen AI Changes the Way We Work" (Aug 2026), embedded in place of the podcast card. New English-language recordings join the English version; Portuguese ones don't.
 - The offer is three speaking formats (keynote, hands-on workshop, executive briefing) plus mentoring as a side offering.

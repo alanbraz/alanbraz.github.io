@@ -446,8 +446,28 @@ const getLangFromUrl = () => {
   return SUPPORTED_LANGS.includes(urlLang) ? urlLang : null;
 };
 
+// Brazilian IANA time zones (America/Sao_Paulo, Manaus, Recife, Noronha...).
+// A visitor in Brazil with an English-only browser still gets the primary PT site.
+const BRAZIL_TIME_ZONES = new Set([
+  'America/Sao_Paulo', 'America/Araguaina', 'America/Bahia', 'America/Belem',
+  'America/Boa_Vista', 'America/Campo_Grande', 'America/Cuiaba', 'America/Eirunepe',
+  'America/Fortaleza', 'America/Maceio', 'America/Manaus', 'America/Noronha',
+  'America/Porto_Velho', 'America/Recife', 'America/Rio_Branco', 'America/Santarem',
+  'Brazil/East', 'Brazil/West', 'Brazil/Acre', 'Brazil/DeNoronha',
+]);
+
+const isInBrazilTimeZone = () => {
+  try {
+    return BRAZIL_TIME_ZONES.has(Intl.DateTimeFormat().resolvedOptions().timeZone);
+  } catch {
+    return false;
+  }
+};
+
+// PT is the primary language: Portuguese in the browser's languages or a Brazilian
+// time zone means PT; everyone else (e.g. a US visitor) gets EN.
 const detectBrowserLang = () => {
-  if (typeof navigator === 'undefined') return 'en';
+  if (typeof navigator === 'undefined') return 'pt';
   const locales = [
     ...(navigator.languages || []),
     navigator.language,
@@ -460,10 +480,26 @@ const detectBrowserLang = () => {
   const prefersPortuguese = locales.some(
     (loc) => loc.startsWith('pt') || loc.includes('-br') || loc.includes('_br')
   );
-  return prefersPortuguese ? 'pt' : 'en';
+  return prefersPortuguese || isInBrazilTimeZone() ? 'pt' : 'en';
 };
 
 const detectDefaultLang = () => getLangFromUrl() || detectBrowserLang();
+
+// index.html ships the PT metadata for link previews (WhatsApp, LinkedIn); once
+// rendered, the head follows the chosen language so search engines index each one.
+const SITE_URL = 'https://alanbraz.com.br/';
+const PAGE_META = {
+  pt: {
+    htmlLang: 'pt-BR',
+    title: 'Alan Braz | Arquiteto de IA Agêntica e Palestrante',
+    description: 'Alan Braz é Arquiteto de Sistemas de IA Agêntica e constrói e avalia sistemas multiagentes desde 2017. Palestrante e instrutor de workshops sobre agentes de IA em produção, avaliação e governança.',
+  },
+  en: {
+    htmlLang: 'en',
+    title: 'Alan Braz | Agentic AI Systems Architect & Keynote Speaker',
+    description: 'Alan Braz is an Agentic AI Systems Architect building and evaluating multi-agent systems since 2017. Keynote speaker and workshop leader on production-grade AI agents, evaluation, and governance.',
+  },
+};
 
 const SOCIAL_LINKS = [
   { href: "https://linkedin.com/in/alanbraz", icon: <Linkedin size={20} />, label: { en: "LinkedIn", pt: "LinkedIn" } },
@@ -809,7 +845,7 @@ export default function AlanBrazPortfolio() {
   // Theme follows the system setting; the `dark:` variants compile to prefers-color-scheme
   const t = DATA[lang];
 
-  // Keep the URL (?lang=) and <html lang> in sync with the selected language
+  // Keep the URL (?lang=), <html lang>, title, description and canonical in sync with the language
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const url = new URL(window.location.href);
@@ -817,7 +853,11 @@ export default function AlanBrazPortfolio() {
       url.searchParams.set('lang', lang);
       window.history.replaceState({}, '', url);
     }
-    document.documentElement.lang = lang;
+    const meta = PAGE_META[lang];
+    document.documentElement.lang = meta.htmlLang;
+    document.title = meta.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', `${SITE_URL}?lang=${lang}`);
   }, [lang]);
 
   // Respond to browser back/forward navigation changing the ?lang= param

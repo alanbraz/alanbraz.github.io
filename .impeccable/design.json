@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T14:11:40+00:00",
+  "title": "Design System: alan.ia.br",
+  "extensions": {
+    "colorMeta": {
+      "research-blue": {
+        "role": "primary",
+        "displayName": "Research Blue",
+        "canonical": "oklch(54.6% 0.245 262.881)",
+        "tailwind": "blue-600",
+        "tonalRamp": [
+          "oklch(28.2% 0.091 267.935)",
+          "oklch(42.4% 0.199 265.638)",
+          "oklch(48.8% 0.243 264.376)",
+          "oklch(54.6% 0.245 262.881)",
+          "oklch(62.3% 0.214 259.815)",
+          "oklch(80.9% 0.105 251.813)",
+          "oklch(88.2% 0.059 254.128)",
+          "oklch(97% 0.014 254.604)"
+        ]
+      },
+      "research-blue-bright": {
+        "role": "primary",
+        "displayName": "Research Blue Bright",
+        "canonical": "oklch(62.3% 0.214 259.815)",
+        "tailwind": "blue-500",
+        "tonalRamp": [
+          "oklch(28.2% 0.091 267.935)",
+          "oklch(42.4% 0.199 265.638)",
+          "oklch(48.8% 0.243 264.376)",
+          "oklch(54.6% 0.245 262.881)",
+          "oklch(62.3% 0.214 259.815)",
+          "oklch(80.9% 0.105 251.813)",
+          "oklch(88.2% 0.059 254.128)",
+          "oklch(97% 0.014 254.604)"
+        ]
+      },
+      "research-blue-glow": {
+        "role": "primary",
+        "displayName": "Research Blue Glow",
+        "canonical": "oklch(70.7% 0.165 254.624)",
+        "tailwind": "blue-400",
+        "tonalRamp": [
+          "oklch(28.2% 0.091 267.935)",
+          "oklch(42.4% 0.199 265.638)",
+          "oklch(48.8% 0.243 264.376)",
+          "oklch(54.6% 0.245 262.881)",
+          "oklch(62.3% 0.214 259.815)",
+          "oklch(80.9% 0.105 251.813)",
+          "oklch(88.2% 0.059 254.128)",
+          "oklch(97% 0.014 254.604)"
+        ]
+      },
+      "research-blue-deep": {
+        "role": "primary",
+        "displayName": "Research Blue Deep",
+        "canonical": "oklch(48.8% 0.243 264.376)",
+        "tailwind": "blue-700",
+        "tonalRamp": [
+          "oklch(28.2% 0.091 267.935)",
+          "oklch(42.4% 0.199 265.638)",
+          "oklch(48.8% 0.243 264.376)",
+          "oklch(54.6% 0.245 262.881)",
+          "oklch(62.3% 0.214 259.815)",
+          "oklch(80.9% 0.105 251.813)",
+          "oklch(88.2% 0.059 254.128)",
+          "oklch(97% 0.014 254.604)"
+        ]
+      },
+      "research-blue-wash": {
+        "role": "primary",
+        "displayName": "Research Blue Wash",
+        "canonical": "oklch(93.2% 0.032 255.585)",
+        "tailwind": "blue-100",
+        "tonalRamp": [
+          "oklch(28.2% 0.091 267.935)",
+          "oklch(42.4% 0.199 265.638)",
+          "oklch(48.8% 0.243 264.376)",
+          "oklch(54.6% 0.245 262.881)",
+          "oklch(62.3% 0.214 259.815)",
+          "oklch(80.9% 0.105 251.813)",
+          "oklch(88.2% 0.059 254.128)",
+          "oklch(97% 0.014 254.604)"
+        ]
+      },
+      "production-teal": {
+        "role": "secondary",
+        "displayName": "Production Teal",
+        "canonical": "oklch(51.1% 0.096 186.391)",
+        "tailwind": "teal-700",
+        "tonalRamp": [
+          "oklch(27.7% 0.046 192.524)",
+          "oklch(43.7% 0.078 188.216)",
+          "oklch(51.1% 0.096 186.391)",
+          "oklch(60% 0.118 184.704)",
+          "oklch(70.4% 0.14 182.503)",
+          "oklch(85.5% 0.138 181.071)",
+          "oklch(91% 0.096 180.426)",
+          "oklch(98.4% 0.014 180.72)"
+        ]
+      },
+      "production-teal-deep": {
+        "role": "secondary",
+        "displayName": "Production Teal Deep",
+        "canonical": "oklch(43.7% 0.078 188.216)",
+        "tailwind": "teal-800",
+        "tonalRamp": [
+          "oklch(27.7% 0.046 192.524)",
+          "oklch(43.7% 0.078 188.216)",
+          "oklch(51.1% 0.096 186.391)",
+          "oklch(60% 0.118 184.704)",
+          "oklch(70.4% 0.14 182.503)",
+          "oklch(85.5% 0.138 181.071)",
+          "oklch(91% 0.096 180.426)",
+          "oklch(98.4% 0.014 180.72)"
+        ]
+      },
+      "production-teal-light": {
+        "role": "secondary",
+        "displayName": "Production Teal Light",
+        "canonical": "oklch(85.5% 0.138 181.071)",
+        "tailwind": "teal-300",
+        "tonalRamp": [
+          "oklch(27.7% 0.046 192.524)",
+          "oklch(43.7% 0.078 188.216)",
+          "oklch(51.1% 0.096 186.391)",
+          "oklch(60% 0.118 184.704)",
+          "oklch(70.4% 0.14 182.503)",
+          "oklch(85.5% 0.138 181.071)",
+          "oklch(91% 0.096 180.426)",
+          "oklch(98.4% 0.014 180.72)"
+        ]
+      },
+      "live-green": {
+        "role": "tertiary",
+        "displayName": "Live Green",
+        "canonical": "oklch(72.3% 0.219 149.579)",
+        "tailwind": "green-500",
+        "tonalRamp": [
+          "oklch(26.6% 0.065 152.934)",
+          "oklch(44.8% 0.119 151.328)",
+          "oklch(52.7% 0.154 150.069)",
+          "oklch(62.7% 0.194 149.214)",
+          "oklch(72.3% 0.219 149.579)",
+          "oklch(87.1% 0.15 154.449)",
+          "oklch(92.5% 0.084 155.995)",
+          "oklch(98.2% 0.018 155.826)"
+        ]
+      },
+      "award-gold": {
+        "role": "tertiary",
+        "displayName": "Award Gold",
+        "canonical": "oklch(85.2% 0.199 91.936)",
+        "tailwind": "yellow-400",
+        "tonalRamp": [
+          "oklch(28.6% 0.066 53.813)",
+          "oklch(47.6% 0.114 61.907)",
+          "oklch(55.4% 0.135 66.442)",
+          "oklch(68.1% 0.162 75.834)",
+          "oklch(79.5% 0.184 86.047)",
+          "oklch(90.5% 0.182 98.111)",
+          "oklch(94.5% 0.129 101.54)",
+          "oklch(98.7% 0.026 102.212)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "oklch(100% 0 0)",
+        "tailwind": "white",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(98.4% 0.003 247.858)",
+        "tailwind": "slate-50",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "oklch(96.8% 0.007 247.896)",
+        "tailwind": "slate-100",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(92.9% 0.013 255.508)",
+        "tailwind": "slate-200",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "quiet-ink": {
+        "role": "neutral",
+        "displayName": "Quiet Ink",
+        "canonical": "oklch(44.6% 0.043 257.281)",
+        "tailwind": "slate-600",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(37.2% 0.044 257.287)",
+        "tailwind": "slate-700",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "body-ink": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "oklch(27.9% 0.041 260.031)",
+        "tailwind": "slate-800",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(20.8% 0.042 265.755)",
+        "tailwind": "slate-900",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "night-body": {
+        "role": "neutral",
+        "displayName": "Night Body",
+        "canonical": "oklch(86.9% 0.022 252.894)",
+        "tailwind": "slate-300",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "Night Line",
+        "canonical": "oklch(37.2% 0.044 257.287)",
+        "tailwind": "slate-700",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "night-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "canonical": "oklch(27.9% 0.041 260.031)",
+        "tailwind": "slate-800",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "night-panel": {
+        "role": "neutral",
+        "displayName": "Night Panel",
+        "canonical": "oklch(20.8% 0.042 265.755)",
+        "tailwind": "slate-900",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "oklch(12.9% 0.042 264.695)",
+        "tailwind": "slate-950",
+        "tonalRamp": [
+          "oklch(12.9% 0.042 264.695)",
+          "oklch(27.9% 0.041 260.031)",
+          "oklch(37.2% 0.044 257.287)",
+          "oklch(44.6% 0.043 257.281)",
+          "oklch(55.4% 0.046 257.417)",
+          "oklch(86.9% 0.022 252.894)",
+          "oklch(92.9% 0.013 255.508)",
+          "oklch(98.4% 0.003 247.858)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name \"Alan Braz\", once per page. 2.25rem below 768px."
+      },
+      "tagline": {
+        "displayName": "Tagline",
+        "purpose": "The one-line role under the name, in Research Blue. 1.25rem below 768px."
+      },
+      "headline-banner": {
+        "displayName": "Headline Banner",
+        "purpose": "The booking banner question, white on the signature gradient. 1.875rem below 768px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles beside their icon chip, the Eminence panel title, the featured-video title."
+      },
+      "stage-name": {
+        "displayName": "Stage Name",
+        "purpose": "Typeset stage and school names in Stages & Classrooms. 1.25rem below 768px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Talk-card titles."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Timeline roles and podcast episode titles."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "The hero bio paragraph, max 42rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Card descriptions and timeline text, max 42rem."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Labels on hero CTAs and platform pills."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase talk audiences and media types."
+      }
+    },
+    "shadows": [
+      {
+        "name": "resting",
+        "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+        "purpose": "Cards, stat tiles and platform pills at rest."
+      },
+      {
+        "name": "hover",
+        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "purpose": "Cards and platform pills on hover."
+      },
+      {
+        "name": "raised",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Hero CTAs on hover, the banner button, the availability badge."
+      },
+      {
+        "name": "stage",
+        "value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+        "purpose": "The hero stage photo only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Tailwind's default easing for hover lifts, color and shadow changes."
+      },
+      {
+        "name": "duration-hover",
+        "value": "150ms",
+        "purpose": "Default duration for hover state transitions."
+      },
+      {
+        "name": "duration-photo-zoom",
+        "value": "700ms",
+        "purpose": "Hero photo and video-thumbnail zoom to 105% on hover."
+      },
+      {
+        "name": "duration-glow",
+        "value": "1000ms",
+        "purpose": "Blue-to-teal glow behind the hero photo brightening from 25% to 50% on hover."
+      },
+      {
+        "name": "pulse",
+        "value": "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "purpose": "The Live Green availability dot only."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Agent Button",
+      "kind": "button",
+      "refersTo": "button-agent",
+      "description": "Second hero CTA in Research Blue, under the booking button; opens the AI-agent chat about talks and experience.",
+      "html": "<a class=\"ds-btn-agent\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 6V2H8\"/><path d=\"M15 11v2\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z\"/><path d=\"M9 11v2\"/></svg><span>Ask my AI agent about my talks &amp; experience</span></a>",
+      "css": ".ds-btn-agent { display: inline-flex; align-items: center; justify-content: center; gap: 12px; width: 100%; max-width: 320px; padding: 16px 24px; border-radius: 1rem; color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; line-height: 1.375; font-weight: 600; text-align: center; text-decoration: none; transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 150ms cubic-bezier(0.4, 0, 0.2, 1); background: var(--color-blue-600, oklch(54.6% 0.245 262.881)); } .ds-btn-agent svg { flex-shrink: 0; } .ds-btn-agent:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); } .ds-btn-agent:focus-visible { outline: 3px solid var(--color-blue-600, oklch(54.6% 0.245 262.881)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Booking Button",
+      "kind": "button",
+      "refersTo": "button-booking",
+      "description": "The primary hero CTA and the conversion: Production Teal, WhatsApp mark, names both talks and mentoring.",
+      "html": "<a class=\"ds-btn-booking\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 24 24\" fill=\"#ffffff\" aria-hidden=\"true\"><path d=\"M16.6 14c-.2-.1-1.5-.7-1.7-.8c-.2-.1-.4-.1-.6.1c-.2.2-.6.8-.8 1c-.1.2-.3.2-.5.1c-.7-.3-1.4-.7-2-1.2c-.5-.5-1-1.1-1.4-1.7c-.1-.2 0-.4.1-.5c.1-.1.2-.3.4-.4c.1-.1.2-.3.2-.4c.1-.1.1-.3 0-.4c-.1-.1-.6-1.3-.8-1.8c-.1-.7-.3-.7-.5-.7h-.5c-.2 0-.5.2-.6.3c-.6.6-.9 1.3-.9 2.1c.1.9.4 1.8 1 2.6c1.1 1.6 2.5 2.9 4.2 3.7c.5.2.9.4 1.4.5c.5.2 1 .2 1.6.1c.7-.1 1.3-.6 1.7-1.2c.2-.4.2-.8.1-1.2l-.4-.2m2.5-9.1C15.2 1 8.9 1 5 4.9c-3.2 3.2-3.8 8.1-1.6 12L2 22l5.3-1.4c1.5.8 3.1 1.2 4.7 1.2c5.5 0 9.9-4.4 9.9-9.9c.1-2.6-1-5.1-2.8-7m-2.7 14c-1.3.8-2.8 1.3-4.4 1.3c-1.5 0-2.9-.4-4.2-1.1l-.3-.2l-3.1.8l.8-3l-.2-.3c-2.4-4-1.2-9 2.7-11.5S16.6 3.7 19 7.5c2.4 3.9 1.3 9-2.6 11.4\"/></svg><span>Book a talk or mentoring on WhatsApp</span></a>",
+      "css": ".ds-btn-booking { display: inline-flex; align-items: center; justify-content: center; gap: 12px; width: 100%; max-width: 320px; padding: 16px 24px; border-radius: 1rem; color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; line-height: 1.375; font-weight: 600; text-align: center; text-decoration: none; transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 150ms cubic-bezier(0.4, 0, 0.2, 1); background: var(--color-teal-700, oklch(51.1% 0.096 186.391)); } .ds-btn-booking svg { flex-shrink: 0; } .ds-btn-booking:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); } .ds-btn-booking:focus-visible { outline: 3px solid var(--color-blue-600, oklch(54.6% 0.245 262.881)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Banner Button",
+      "kind": "button",
+      "refersTo": "button-banner",
+      "description": "White pill inside the booking banner; opens WhatsApp. An email link sits under it.",
+      "html": "<div class=\"ds-banner-bg\"><a class=\"ds-btn-banner\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M16.6 14c-.2-.1-1.5-.7-1.7-.8c-.2-.1-.4-.1-.6.1c-.2.2-.6.8-.8 1c-.1.2-.3.2-.5.1c-.7-.3-1.4-.7-2-1.2c-.5-.5-1-1.1-1.4-1.7c-.1-.2 0-.4.1-.5c.1-.1.2-.3.4-.4c.1-.1.2-.3.2-.4c.1-.1.1-.3 0-.4c-.1-.1-.6-1.3-.8-1.8c-.1-.7-.3-.7-.5-.7h-.5c-.2 0-.5.2-.6.3c-.6.6-.9 1.3-.9 2.1c.1.9.4 1.8 1 2.6c1.1 1.6 2.5 2.9 4.2 3.7c.5.2.9.4 1.4.5c.5.2 1 .2 1.6.1c.7-.1 1.3-.6 1.7-1.2c.2-.4.2-.8.1-1.2l-.4-.2m2.5-9.1C15.2 1 8.9 1 5 4.9c-3.2 3.2-3.8 8.1-1.6 12L2 22l5.3-1.4c1.5.8 3.1 1.2 4.7 1.2c5.5 0 9.9-4.4 9.9-9.9c.1-2.6-1-5.1-2.8-7m-2.7 14c-1.3.8-2.8 1.3-4.4 1.3c-1.5 0-2.9-.4-4.2-1.1l-.3-.2l-3.1.8l.8-3l-.2-.3c-2.4-4-1.2-9 2.7-11.5S16.6 3.7 19 7.5c2.4 3.9 1.3 9-2.6 11.4\"/></svg>Book on WhatsApp</a></div>",
+      "css": ".ds-banner-bg { padding: 32px; border-radius: 1.5rem; background: linear-gradient(to right, var(--color-blue-700, oklch(48.8% 0.243 264.376)), var(--color-teal-700, oklch(51.1% 0.096 186.391))); } .ds-btn-banner { display: inline-flex; align-items: center; gap: 8px; padding: 16px 32px; border-radius: 9999px; background: #fff; color: var(--color-teal-800, oklch(43.7% 0.078 188.216)); font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 700; font-size: 1rem; text-decoration: none; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-banner:hover { transform: scale(1.05); background: var(--color-teal-50, oklch(98.4% 0.014 180.72)); } .ds-btn-banner:focus-visible { outline: 4px solid #fff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Platform Pill",
+      "kind": "button",
+      "refersTo": "button-platform",
+      "description": "Link pill to a listening or watching platform; the icon keeps the platform color.",
+      "html": "<a class=\"ds-pill-platform\" href=\"#\"><span class=\"ds-pill-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17\"/><path d=\"m10 15 5-3-5-3z\"/></svg></span>Watch on YouTube</a>",
+      "css": ".ds-pill-platform { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 9999px; background: var(--color-slate-100, oklch(96.8% 0.007 247.896)); color: var(--color-slate-800, oklch(27.9% 0.041 260.031)); font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; text-decoration: none; box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-pill-icon { display: inline-flex; color: oklch(57.7% 0.245 27.325); } .ds-pill-platform:hover { transform: translateY(-2px); box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); } .ds-pill-platform:focus-visible { outline: 3px solid var(--color-blue-600, oklch(54.6% 0.245 262.881)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Social Icon Button",
+      "kind": "button",
+      "refersTo": "button-social",
+      "description": "Round icon link in the hero social row; each has a label and tooltip.",
+      "html": "<div class=\"ds-social-row\"><a class=\"ds-btn-social\" href=\"#\" aria-label=\"LinkedIn\" title=\"LinkedIn\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z\"/><rect width=\"4\" height=\"12\" x=\"2\" y=\"9\"/><circle cx=\"4\" cy=\"4\" r=\"2\"/></svg></a><a class=\"ds-btn-social\" href=\"#\" aria-label=\"Email\" title=\"Email\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"/><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/></svg></a></div>",
+      "css": ".ds-social-row { display: flex; gap: 16px; } .ds-btn-social { display: inline-flex; align-items: center; justify-content: center; padding: 12px; border-radius: 9999px; background: var(--color-slate-100, oklch(96.8% 0.007 247.896)); color: var(--color-slate-700, oklch(37.2% 0.044 257.287)); transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-btn-social:hover { background: var(--color-blue-100, oklch(93.2% 0.032 255.585)); transform: scale(1.1); } .ds-btn-social:focus-visible { outline: 3px solid var(--color-blue-600, oklch(54.6% 0.245 262.881)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Tag Chip",
+      "kind": "chip",
+      "refersTo": "chip-tag",
+      "description": "Static descriptor under talk and teaching cards; not interactive.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-chip\">Reference architecture</span><span class=\"ds-chip\">Agent evaluation</span><span class=\"ds-chip\">Failure modes &amp; cost</span></div>",
+      "css": ".ds-chip-row { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip { padding: 4px 12px; border-radius: 9999px; background: var(--color-slate-100, oklch(96.8% 0.007 247.896)); color: var(--color-slate-700, oklch(37.2% 0.044 257.287)); font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.75rem; line-height: 1rem; font-weight: 500; }"
+    },
+    {
+      "name": "Talk Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Featured-talk card: icon tile, uppercase audience label, title, description, tags. Lifts and turns its border blue on hover.",
+      "html": "<article class=\"ds-card-talk\"><div class=\"ds-card-head\"><span class=\"ds-card-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 6V2H8\"/><path d=\"M15 11v2\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z\"/><path d=\"M9 11v2\"/></svg></span><span class=\"ds-card-audience\">Technical, for architects &amp; engineering leaders</span></div><h3 class=\"ds-card-title\">Agents That Survive Production</h3><p class=\"ds-card-desc\">Orchestration, guardrails, and the evaluation problem nobody demos. A reference architecture for agentic systems in production.</p><div class=\"ds-card-tags\"><span>Reference architecture</span><span>Agent evaluation</span></div></article>",
+      "css": ".ds-card-talk { max-width: 420px; padding: 24px; border-radius: 1rem; background: #fff; border: 1px solid var(--color-slate-100, oklch(96.8% 0.007 247.896)); box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); font-family: ui-sans-serif, system-ui, sans-serif; transition: box-shadow 150ms cubic-bezier(0.4, 0, 0.2, 1), border-color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-card-talk:hover { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); border-color: var(--color-blue-500, oklch(62.3% 0.214 259.815)); } .ds-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; } .ds-card-icon { display: inline-flex; padding: 12px; border-radius: 0.75rem; background: var(--color-slate-50, oklch(98.4% 0.003 247.858)); color: var(--color-blue-500, oklch(62.3% 0.214 259.815)); transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-card-talk:hover .ds-card-icon { transform: scale(1.05); } .ds-card-audience { font-size: 0.75rem; line-height: 1rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-slate-600, oklch(44.6% 0.043 257.281)); } .ds-card-title { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.75rem; font-weight: 700; color: var(--color-slate-900, oklch(20.8% 0.042 265.755)); } .ds-card-desc { margin: 0 0 16px; font-size: 0.875rem; line-height: 1.625; color: var(--color-slate-800, oklch(27.9% 0.041 260.031)); } .ds-card-tags { display: flex; flex-wrap: wrap; gap: 8px; } .ds-card-tags span { padding: 4px 12px; border-radius: 9999px; background: var(--color-slate-100, oklch(96.8% 0.007 247.896)); color: var(--color-slate-700, oklch(37.2% 0.044 257.287)); font-size: 0.75rem; line-height: 1rem; font-weight: 500; }"
+    },
+    {
+      "name": "Section Header",
+      "kind": "custom",
+      "refersTo": "section-icon",
+      "description": "Research Blue Wash icon chip plus Headline, used on every titled section.",
+      "html": "<div class=\"ds-section-head\"><span class=\"ds-section-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 19v3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/></svg></span><h2>Featured Talks</h2></div>",
+      "css": ".ds-section-head { display: flex; align-items: center; gap: 12px; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-section-icon { display: inline-flex; padding: 8px; border-radius: 0.5rem; background: var(--color-blue-100, oklch(93.2% 0.032 255.585)); color: var(--color-blue-600, oklch(54.6% 0.245 262.881)); } .ds-section-head h2 { margin: 0; font-size: 1.5rem; line-height: 2rem; font-weight: 700; color: var(--color-slate-900, oklch(20.8% 0.042 265.755)); }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky 64px bar: gradient wordmark at left, globe plus language code toggle at right.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-mark\">alan.ia.br</span><button class=\"ds-nav-lang\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg>EN</button></nav>",
+      "css": ".ds-nav { display: flex; justify-content: space-between; align-items: center; height: 64px; padding: 0 24px; background: rgb(255 255 255 / 0.8); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--color-slate-200, oklch(92.9% 0.013 255.508)); font-family: ui-sans-serif, system-ui, sans-serif; } .ds-nav-mark { font-size: 1.25rem; line-height: 1.75rem; font-weight: 700; letter-spacing: -0.025em; background: linear-gradient(to right, var(--color-blue-600, oklch(54.6% 0.245 262.881)), var(--color-teal-500, oklch(70.4% 0.14 182.503))); -webkit-background-clip: text; background-clip: text; color: transparent; } .ds-nav-lang { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: var(--color-slate-800, oklch(27.9% 0.041 260.031)); font: inherit; font-size: 0.875rem; font-weight: 500; cursor: pointer; transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-nav-lang:hover { color: var(--color-blue-600, oklch(54.6% 0.245 262.881)); } .ds-nav-lang:focus-visible { outline: 3px solid var(--color-blue-600, oklch(54.6% 0.245 262.881)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Availability Badge",
+      "kind": "custom",
+      "refersTo": "badge-availability",
+      "description": "White badge that overhangs the hero photo with a pulsing Live Green dot.",
+      "html": "<span class=\"ds-badge-live\"><span class=\"ds-badge-dot\"></span>Available for talks &amp; workshops</span>",
+      "css": ".ds-badge-live { display: inline-flex; align-items: center; gap: 8px; padding: 12px; border-radius: 0.5rem; background: #fff; border: 1px solid var(--color-slate-100, oklch(96.8% 0.007 247.896)); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.75rem; line-height: 1rem; font-weight: 700; color: var(--color-slate-900, oklch(20.8% 0.042 265.755)); } .ds-badge-dot { width: 8px; height: 8px; border-radius: 9999px; background: var(--color-green-500, oklch(72.3% 0.219 149.579)); animation: ds-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; } @keyframes ds-pulse { 50% { opacity: 0.5; } } @media (prefers-reduced-motion: reduce) { .ds-badge-dot { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Speaker's Dossier",
+    "overview": "The site is a speaker's press kit that has to win in one scroll. An event organizer or corporate buyer lands, sees Alan on stage, reads the credentials, finds the talk meant for their room, and books. It is ordered like a dossier: a factual hero, a wall of stages, two talks, honors, a career timeline, a booking banner. Every block is proof, and the reader can scan it in the order a buyer actually checks things.\n\nThe mood is energetic, bold and modern, and the energy comes from structure, not ornament: a large stage photo, extra-bold display weight, the blue-to-teal signature, and surfaces that lift when you reach for them. Density is moderate. One 64rem column, wide 80px gaps between sections, compact cards with small text inside them. Light and dark themes both ship and follow the visitor's system setting; dark is the same system on a night ground, not a different look.\n\nConfirmed rejections: orange-to-pink and purple-to-blue gradients were retired in the December 2026 polish pass and are not reused. Logos are never used for stages, clients or employers; names are set as type.",
+    "keyCharacteristics": [
+      "Stage photo plus two stacked buttons anchor the hero's left column: WhatsApp booking first, the AI agent second.",
+      "Two brand hues with distinct jobs: Research Blue for proof and the AI agent, Production Teal for the live booking channel.",
+      "One signature gradient, blue to teal, on two surfaces only: the wordmark and the booking banner.",
+      "One system sans family; hierarchy comes from weight (500 to 800) and size.",
+      "Flat at rest, lifts on hover: hairline borders and faint shadows that grow on interaction.",
+      "Crisp, direct components: clear labels, pill and soft-rounded shapes, no ornament."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Channel Rule",
+        "body": "Research Blue means proof and the AI agent; Production Teal means \"talk to Alan now\" (WhatsApp, booking). A new booking action is teal; a new credential or link is blue. Never swap them.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Gradient Rule",
+        "body": "Blue to teal, left to right, is the only gradient, and it appears in exactly three places. The wordmark runs Research Blue to a lighter teal, the hero photo's glow halos it, and the booking banner runs Research Blue Deep to Production Teal, dark enough that its white text holds 5.4:1 end to end. Nothing else gets a gradient: stat tiles carry a flat Research Blue top rule, and the PT podcast card is a plain surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "One sans family carries the whole site. Hierarchy comes from weight steps (500, 600, 700, 800) and size, never from a second decorative face or from gradient-filled headings (the wordmark is the single exception, under the One Gradient Rule).",
+        "section": "typography"
+      },
+      {
+        "name": "The Stage Names Rule",
+        "body": "Stages, schools and employers are set as bold type, never as logos. This keeps the wall honest and keeps IBM and other institutions as credentials, not branding.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dossier Column Rule",
+        "body": "All content lives in the one 64rem column. Only the nav and footer bands span the viewport; the booking banner and panels are contained rounded blocks inside the column.",
+        "section": "layout"
+      },
+      {
+        "name": "The Lift-on-Interaction Rule",
+        "body": "Shadows grow only in response to hover or focus, or on the few elements that must read as the top of the page (hero photo, availability badge, banner button). Nothing new gets a heavy resting shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give every new booking action Production Teal and every new credential or link Research Blue (the Two-Channel Rule).",
+      "**Do** use flat color for new surfaces; the blue-to-teal gradient is reserved for the wordmark, the photo glow and the booking banner.",
+      "**Do** keep resting surfaces on a 1px hairline with the Resting shadow, and let hover add the lift.",
+      "**Do** build hierarchy with the one sans family at weights 500 to 800.",
+      "**Do** set stage, school and employer names as bold type in the stages panel, and prove them with real event photos in the stage gallery, captioned only with verified events and credited photographers.",
+      "**Do** ship every component in both themes, pairing each light token with its dark counterpart from the Colors section.",
+      "**Do** keep text at 4.5:1 or better. On light surfaces muted text goes no lighter than Quiet Ink (`slate-600`); any new gradient behind text must hold 4.5:1 at its lightest stop."
+    ],
+    "donts": [
+      "**Don't** bring back orange-to-pink or purple gradients, or a blurred color blob as decoration.",
+      "**Don't** use logos for stages, clients or employers, and never an IBM logo.",
+      "**Don't** turn icon accent or platform colors into surface or text colors.",
+      "**Don't** introduce a second typeface or gradient-filled headings.",
+      "**Don't** add heavy resting shadows; the Stage shadow belongs to the hero photo alone.",
+      "**Don't** add full-bleed content sections; only the nav and footer bands span the viewport.",
+      "**Don't** use `slate-400` or `slate-500` for small text on white or Paper."
+    ]
+  }
+}

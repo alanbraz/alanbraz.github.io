@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/App.jsx"
+        ],
+        "createdAt": "2026-12-10T20:21:27.560Z",
+        "reason": "User confirmed blue-to-teal as the signature gradient in the /impeccable document round; DESIGN.md's One Gradient Rule names the alan.ia.br wordmark as its sanctioned text use"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-11T12:29:18.414Z",
+        "reason": "User confirmed blue-to-teal as the signature gradient in the /impeccable document round; index.html renders the alan.ia.br wordmark from output.css, the only bg-clip-text use (src/App.jsx), sanctioned by DESIGN.md's One Gradient Rule"
+      }
+    ]
+  }
+}

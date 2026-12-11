@@ -30,6 +30,7 @@ Alan has built and evaluated multi-agent systems since 2017, before "agentic AI"
 - **Brazil first.** Portuguese is the primary market and language, and most bookings come from Brazil. English exists for international credibility and the occasional global event.
 - Language is set by `?lang=en|pt` (shareable links). Without it, a browser with any Portuguese locale, or a device in a Brazilian time zone, gets PT, and everyone else gets EN. No IP geolocation is used. `index.html` ships PT metadata (`lang="pt-BR"`, `og:locale` pt_BR), so link previews on WhatsApp and LinkedIn are in Portuguese. hreflang alternates point to `?lang=pt` and `?lang=en`, and the app syncs `<html lang>`, title, description and canonical to the chosen language.
 - **Portuguese-language content stays in the PT version.** The PullreCast podcast and most talks and appearances are in Portuguese, so the media list, teaching (Alura, Maratona IA), the podcast card, the live episode feed, and the Spotify and Instagram (@pullrecast) links show only in PT. This is deliberate, not a gap to close.
+- The PT "No Palco e nos Estúdios" section opens with a featured PullreCast studio episode: *LinkedIn na Era da IA*, EP#149 on Tem Tempo para Pergunta?, recorded live at TDC (Sep 2026, youtube.com/watch?v=w_e-6UTIeTU). It is PT-only because the episode is in Portuguese.
 - English shows English-language proof only. Today that is one videocast: *Technology and Friends* episode 915, "How Gen AI Changes the Way We Work" (Aug 2026), embedded in place of the podcast card. New English-language recordings join the English version; Portuguese ones don't.
 - The offer is three speaking formats (keynote, hands-on workshop, executive briefing) plus mentoring as a side offering.
 
@@ -56,7 +57,7 @@ In the repository:
 - Patent, publication and citation numbers come from Google Scholar (checked 2026-12-11: 561 citations, h-index 13). Scholar lists 15 patent entries, but two are applications for inventions that were later granted, so the site counts 13. It lists 19 non-patent entries, which come to 16 once duplicates are merged. Recheck Scholar before raising any of these numbers.
 - Stages and classrooms list, technical-eminence awards, the two featured talks, career timeline, media appearances (PT), Alura courses, Maratona IA.
 - `src/assets/speaker.jpg` (the hero stage photo), and five event photos in `src/assets/gallery/` used by the On Stage gallery (TDC Future Porto Alegre, TDC São Paulo Summit 2025, TDC Business São Paulo 2024, Grou Sessions São Paulo, Cidade Empreende 2025). Alan removed the TDC Business 2023 photo from the gallery in Dec 2026. Sixteen full-resolution originals sit in `src/assets/photos/`, which is gitignored: they stay on Alan's machine and are not committed.
-- `public/alanbraz_full_resume.pdf`, `public/Granite-Mellea.pdf` (a slide deck, currently unlinked), `public/og-image.png`.
+- `public/Alan_Braz_Resume_Staff_Agentic_Software_Engineer_US.pdf` (the linked full resume, in English), `public/alanbraz_full_resume.pdf` (previous resume, unlinked but kept for old links), `public/Granite-Mellea.pdf` (a slide deck, currently unlinked), `public/og-image.png`.
 
 Available from Alan but not yet in the repo:
 

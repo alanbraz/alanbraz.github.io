@@ -38,6 +38,8 @@ import tdcBusinessSp2024Sm from './assets/gallery/tdc-business-sp-2024-sm.jpg';
 import tdcBusinessSp2024Lg from './assets/gallery/tdc-business-sp-2024-lg.jpg';
 import grouSessionsSm from './assets/gallery/grou-sessions-sm.jpg';
 import grouSessionsLg from './assets/gallery/grou-sessions-lg.jpg';
+import pullrecastEp149Sm from './assets/gallery/pullrecast-ep149-sm.jpg';
+import pullrecastEp149Lg from './assets/gallery/pullrecast-ep149-lg.jpg';
 
 // Talk photos. `event` is set only where the event is verified (file name, on-screen branding,
 // or confirmed by Alan); `credit` comes from the original file's metadata. Order and `span` fill
@@ -296,6 +298,13 @@ const DATA = {
           icon: <Mic size={20} className="text-pink-500" />
         },
         {
+          title: "O futuro (presente) da IA é Open Source",
+          desc: "TDC Community Talks: como projetos abertos estão moldando a IA e as oportunidades que isso abre para desenvolvedores, pesquisadores e empresas.",
+          type: "Videocast",
+          link: "https://www.youtube.com/watch?v=4Ur2HTzUIPI",
+          icon: <Video size={20} className="text-red-600" />
+        },
+        {
           title: "Liderança Humanizada e o Impacto da IA",
           desc: "Podcast do TDC - Tem tempo para Pergunta? - Alan recebe Valéria Baptista, Product Manager na Magalu.", // Na conversa, eles falam a importância da liderança humanizada, a evolução do papel do líder e o impacto da inteligência artificial nas carreiras e nas empresas, com foco em nuvem e segurança.",
           type: "Videocast",
@@ -333,9 +342,20 @@ const DATA = {
       ]
     },
     gallery: {
-      title: "No Palco",
-      subtitle: "Keynotes, workshops e gravações de podcast ao vivo, de palcos principais de conferências a sessões in-company.",
-      photo: "Foto"
+      title: "No Palco e nos Estúdios",
+      subtitle: "Keynotes, workshops e gravações de podcast ao vivo, dos palcos principais de conferências aos estúdios e sessões in-company.",
+      photo: "Foto",
+      // Portuguese-language episode, so it is featured only in PT
+      featured: {
+        id: "w_e-6UTIeTU",
+        url: "https://www.youtube.com/watch?v=w_e-6UTIeTU",
+        title: "LinkedIn na Era da IA",
+        meta: "PullreCast no Tem Tempo para Pergunta? · EP#149 · Gravado ao vivo no TDC · Set 2026 · 40 min",
+        desc: "Ao lado de Thierry Cintra, recebo Anderson Alvez, especialista em recrutamento, para falar de expansão de carreira, robôs de recrutamento (ATS) e como criar conteúdo autêntico em colaboração com a IA.",
+        poster: { sm: pullrecastEp149Sm, lg: pullrecastEp149Lg, w: 1280, h: 720 },
+        play: "Assistir ao episódio",
+        watch: "Ver no YouTube"
+      }
     },
     logos: {
       title: "Palcos & Salas de Aula",
@@ -509,7 +529,7 @@ const SOCIAL_LINKS = [
   { href: "https://github.com/alanbraz", icon: <Github size={20} />, label: { en: "GitHub", pt: "GitHub" } },
   { href: "https://instagram.com/pullrecast", icon: <Instagram size={20} />, label: { en: "Instagram", pt: "Instagram" }, langs: ['pt'] },
   { href: "mailto:alan@podcast.ia.br", icon: <Mail size={20} />, label: { en: "Email", pt: "Email" } },
-  { href: "/alanbraz_full_resume.pdf", icon: <FileDown size={20} />, label: { en: "Download full resume", pt: "Baixar currículo completo [Inglês]" } },
+  { href: "/Alan_Braz_Resume_Staff_Agentic_Software_Engineer_US.pdf", icon: <FileDown size={20} />, label: { en: "Download full resume", pt: "Baixar currículo completo [Inglês]" } },
   // { href: "/Granite-Mellea.pdf", icon: <Presentation size={20} />, label: { en: "Download TN25 slides", pt: "Baixar TN25 slides" } },
 ];
 
@@ -721,6 +741,22 @@ const StageGallery = ({ t, lang }) => (
     <SectionHeader title={t.title} icon={<Camera size={24} />} />
     <p className="text-slate-700 dark:text-slate-300 mb-8 max-w-3xl leading-relaxed -mt-4">{t.subtitle}</p>
 
+    {t.featured && (
+      <article className="mb-4 grid md:grid-cols-5 gap-5 md:gap-8 md:items-center bg-white dark:bg-slate-800 p-4 sm:p-6 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm">
+        <VideoPlayer
+          video={t.featured}
+          sizes="(min-width: 1024px) 544px, (min-width: 768px) 416px, 92vw"
+          className="md:col-span-3"
+        />
+        <div className="md:col-span-2 flex flex-col">
+          <h3 className="text-2xl font-bold text-slate-900 dark:text-white text-balance">{t.featured.title}</h3>
+          <p className="text-sm text-slate-600 dark:text-slate-300 mt-1 mb-3">{t.featured.meta}</p>
+          <p className="text-slate-700 dark:text-slate-300 leading-relaxed mb-5">{t.featured.desc}</p>
+          <WatchOnYouTube video={t.featured} />
+        </div>
+      </article>
+    )}
+
     <ul className="-mx-4 px-4 sm:-mx-6 sm:px-6 md:mx-0 md:px-0 flex md:grid md:grid-cols-4 md:auto-rows-[11rem] lg:auto-rows-[13rem] md:grid-flow-dense gap-3 md:gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-px-4 sm:scroll-px-6 pb-2 md:pb-0">
       {STAGE_PHOTOS.map((photo, i) => {
         const portrait = photo.h > photo.w;
@@ -768,13 +804,13 @@ const LogoWall = ({ title, items }) => (
   </div>
 );
 
-// English-language videocast; loads the YouTube player only after a click
-const FeaturedVideo = ({ video }) => {
+// Click-to-load YouTube player: shows a poster and only loads the iframe after a click
+const VideoPlayer = ({ video, sizes, className = '' }) => {
   const [playing, setPlaying] = useState(false);
+  const poster = video.poster;
 
   return (
-    <div className="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col">
-      <div className="relative aspect-video w-full rounded-2xl overflow-hidden bg-slate-900 shadow-md mb-6">
+    <div className={`relative aspect-video w-full rounded-2xl overflow-hidden bg-slate-900 shadow-md ${className}`}>
         {playing ? (
           <iframe
             className="absolute inset-0 w-full h-full"
@@ -792,9 +828,11 @@ const FeaturedVideo = ({ video }) => {
             aria-label={`${video.play}: ${video.title}`}
           >
             <img
-              src={`https://i.ytimg.com/vi/${video.id}/maxresdefault.jpg`}
+              src={poster ? poster.sm : `https://i.ytimg.com/vi/${video.id}/maxresdefault.jpg`}
+              {...(poster ? { srcSet: `${poster.sm} 640w, ${poster.lg} ${poster.w}w`, sizes, width: poster.w, height: poster.h } : {})}
               alt=""
               loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover transition-transform duration-700 motion-safe:group-hover:scale-105"
             />
             <span className="absolute inset-0 flex items-center justify-center">
@@ -804,21 +842,31 @@ const FeaturedVideo = ({ video }) => {
             </span>
           </button>
         )}
-      </div>
-      <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-1 text-balance">{video.title}</h2>
-      <p className="text-sm text-slate-600 dark:text-slate-300 mb-4">{video.meta}</p>
-      <p className="text-slate-700 dark:text-slate-300 mb-6">{video.desc}</p>
-      <a
-        href={video.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-auto self-start inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-800 dark:text-slate-200 font-semibold text-sm shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all"
-      >
-        <Youtube size={18} className="text-red-600 dark:text-red-400" aria-hidden="true" /> {video.watch}
-      </a>
     </div>
   );
 };
+
+const WatchOnYouTube = ({ video, className = '' }) => (
+  <a
+    href={video.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    className={`self-start inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-800 dark:text-slate-200 font-semibold text-sm shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all ${className}`}
+  >
+    <Youtube size={18} className="text-red-600 dark:text-red-400" aria-hidden="true" /> {video.watch}
+  </a>
+);
+
+// English-language videocast card (EN version, next to Technical Eminence)
+const FeaturedVideo = ({ video }) => (
+    <div className="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col">
+      <VideoPlayer video={video} className="mb-6" />
+      <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-1 text-balance">{video.title}</h2>
+      <p className="text-sm text-slate-600 dark:text-slate-300 mb-4">{video.meta}</p>
+      <p className="text-slate-700 dark:text-slate-300 mb-6">{video.desc}</p>
+      <WatchOnYouTube video={video} className="mt-auto" />
+    </div>
+);
 
 const ExperienceItem = ({ item, isLast }) => (
   <div className="flex gap-4">
